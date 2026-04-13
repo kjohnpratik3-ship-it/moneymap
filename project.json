@@ -1,0 +1,22 @@
+{
+  "overview": "A personal budget tracking app where users log spending transactions, assign them to categories, and see monthly spending breakdowns with visual charts. Login with Internet Identity for private, persistent data.",
+  "features": [
+    "Login with Internet Identity",
+    "Add, edit, and delete spending transactions",
+    "Assign transactions to categories (default + custom)",
+    "Monthly dashboard with total spending and category breakdown",
+    "Bar/pie chart visualizing spending by category",
+    "Navigate between months",
+    "Persistent data storage"
+  ],
+  "category": "productivity",
+  "tags": [
+    "budget",
+    "finance",
+    "spending",
+    "tracking",
+    "personal-finance",
+    "charts"
+  ],
+  "last_updated": "2026-04-13T20:49:06.990Z"
+}

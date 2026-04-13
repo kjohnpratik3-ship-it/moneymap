@@ -1,0 +1,47 @@
+// Version: 1.0.0
+type Data__791452850<K, V> =
+  {var count : Nat__490723111; kvs : [var ?(K, V)]};
+type Internal__8484328<K, V> =
+  {children : [var ?Node__46230540<K, V>]; data : Data__791452850<K, V>};
+type Leaf__809889148<K, V> = {data : Data__791452850<K, V>};
+type List__415060402<T> = List__790383201<T>;
+type List__790383201<T> =
+  {
+    var blockIndex : Nat__490723111;
+    var blocks : [var [var ?T]];
+    var elementIndex : Nat__490723111
+  };
+type Map__158565046<K, V> = Map__297112838<K, V>;
+type Map__297112838<K, V> =
+  {var root : Node__46230540<K, V>; var size : Nat__490723111};
+type Map__605269027<K, V> = Map__158565046<K, V>;
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type Node__46230540<K, V> =
+  {#internal : Internal__8484328<K, V>; #leaf : Leaf__809889148<K, V>};
+type Timestamp__118761982 = Timestamp__301639476;
+type Timestamp__301639476 = Int;
+type TransactionId__138870153 = Nat;
+type TransactionId__280844095 = TransactionId__138870153;
+type Transaction__42537293 =
+  {
+    amount : Float;
+    category : Text;
+    createdAt : Timestamp__118761982;
+    date : Text;
+    description : ?Text;
+    id : TransactionId__280844095;
+    owner : UserId__513714410
+  };
+type UserId__158757552 = Principal;
+type UserId__513714410 = UserId__158757552;
+actor {
+  stable budgetState :
+    {
+      customCategories :
+        Map__605269027<UserId__513714410, List__415060402<Text>>;
+      var nextId : TransactionId__280844095;
+      transactions :
+        Map__605269027<TransactionId__280844095, Transaction__42537293>
+    }
+};
